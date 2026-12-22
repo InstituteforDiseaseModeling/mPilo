@@ -2,7 +2,7 @@ nbstripout
 pydantic==2.6.4
 pre-commit
 sentence_transformers==2.4.0
-transformers==4.38.1
+transformers==5.25.0
 faiss-cpu==1.7.4
 langchain==0.1.12
 langchain-community==0.0.28
