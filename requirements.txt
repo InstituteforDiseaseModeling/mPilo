@@ -7,7 +7,7 @@ faiss-cpu==1.7.4
 langchain==0.1.12
 langchain-community==0.0.28
 langchain_core==0.1.32
-langchain-openai==0.0.8
+langchain-openai==1.1.14
 openai==1.14.0
 gradio==4.21.0
 openai>=0.27.8
